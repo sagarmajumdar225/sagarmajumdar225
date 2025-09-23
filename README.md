@@ -3,7 +3,7 @@ I am a cybersecurity professional, penetration tester, and the Co-founder of ORI
 <br>
 With extensive experience in the field, I combine technical expertise with a holistic approach to security to deliver effective solutions. As a penetration tester, I'm skilled at identifying weaknesses and exploiting them in a controlled manner to help organizations improve their security posture. My goal is not only to find vulnerabilities but also to provide actionable insights for long-term security.
 <br>
-In addition to my work as a cybersecurity professional, I'm a computer teacher at the Central Board of Computer Education (CBCE) and a cybersecurity mentor at Superprof. I believe in the importance of cybersecurity education and awareness and am always willing to provide guidance and support.
+In addition to my work as a cybersecurity professional, I'm a computer teacher at the <b>Central Board of Computer Education (CBCE)</b> and a cybersecurity mentor at Superprof. I believe in the importance of cybersecurity education and awareness and am always willing to provide guidance and support. As a Branch Head I'm running a computer training centre "CBCE HABRA".
 <br>
 I am committed to conducting all my work legally and ethically, always prioritizing the protection of my clients' data and systems. I hold a CCEH - Cisco Certified Ethical Hacker certificate.
 
