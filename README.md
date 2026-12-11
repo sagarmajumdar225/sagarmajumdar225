@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a cybersecurity professional, penetration tester, and the Co-founder of ORII- Open Research Institute of India, India's first open research institute. My focus is on helping organizations operate safely and securely in today's digital landscape by identifying and mitigating potential threats and vulnerabilities.
+I am a cybersecurity professional, penetration tester, and the Founder of SM Secure Studio. My focus is on helping organizations operate safely and securely in today's digital landscape by identifying and mitigating potential threats and vulnerabilities.
 <br>
 With extensive experience in the field, I combine technical expertise with a holistic approach to security to deliver effective solutions. As a penetration tester, I'm skilled at identifying weaknesses and exploiting them in a controlled manner to help organizations improve their security posture. My goal is not only to find vulnerabilities but also to provide actionable insights for long-term security.
 <br>
